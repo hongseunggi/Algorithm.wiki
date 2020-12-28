@@ -1,1 +1,1 @@
-Welcome to the Algorithm wiki!
+# 알고리즘
